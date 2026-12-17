@@ -15,8 +15,6 @@ import ak from "../assets/img/oo/11.png";
 import al from "../assets/img/oo/12.png";
 import am from "../assets/img/oo/13.png";
 import an from "../assets/img/oo/14.png";
-
-
 ---
 
 <style>
@@ -35,13 +33,12 @@ import an from "../assets/img/oo/14.png";
     }
     #oo:before {
         content: "🙂 ";
-        color: var(--main-color)
+        color: var(--main-color);
     }
 </style>
 
-
 <BaseLayout title="oOoO" desc="" pageId="Ooo">
-    <h1 id="oo">;;;;?,?,?</h1>
+    <h1 id="oo"></h1>
     <div class="gallery">
         <BaseGallery name={an} altTxt="" />
         <BaseGallery name={am} altTxt="" />
@@ -58,4 +55,26 @@ import an from "../assets/img/oo/14.png";
         <BaseGallery name={ab} altTxt="" />
         <BaseGallery name={aa} altTxt="" />
     </div>
+    <script>
+        const title = document.getElementById("oo");
+        const chars = {
+            1: "o",
+            2: "<",
+            3: "?",
+            4: "_",
+            5: ",",
+            6: ":",
+            7: ">"
+        }
+        const rndLen = Math.floor(Math.random() * 14) + 1;
+        console.log(rndLen);
+        const charsLen = Object.keys(chars).length;
+        const res = [];
+        for (let i = 0; i < rndLen; i++) {
+            const rndChar = Math.floor(Math.random() * charsLen);
+            const choice = chars[rndChar];
+            res.push(chars[rndChar])
+        }
+        title?.append(res);
+    </script>
 </BaseLayout>
