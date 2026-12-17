@@ -26,9 +26,19 @@ import tricyclism from "../assets/img/releases/tricyclism.jpg";
 import warbles from "../assets/img/releases/warbles.jpg";
 import zeros from "../assets/img/releases/zeros.jpg";
 import spine from "../assets/img/releases/spine.jpg";
+import blink from "../assets/img/releases/blink.jpg";
+import ae from '../assets/img/releases/ae.jpg'
 ---
 
 <div class="time-upcoming">upcoming stuff/events</div>
+<div class="stuff-rows card_down">
+    <details>
+        <summary class="unfold clic">📂˚°•</summary>
+        <ul>....</ul>
+    </details>
+</div>
+
+<div class="time">past stuff/events</div>
 <div class="stuff-rows card_down">
     <details>
         <summary class="unfold clic">📂˚°•</summary>
@@ -53,15 +63,6 @@ import spine from "../assets/img/releases/spine.jpg";
                     linkType="external-link"
                 />
             </li>
-        </ul>
-    </details>
-</div>
-
-<div class="time">past stuff/events</div>
-<div class="stuff-rows card_down">
-    <details>
-        <summary class="unfold clic">📂˚°•</summary>
-        <ul>
             <li>
                 <Thing
                     date="2026-07-29"
@@ -258,6 +259,28 @@ import spine from "../assets/img/releases/spine.jpg";
     <details>
         <summary class="unfold clic">📂˚°•</summary>
         <ul>
+            <li>
+                <Thing
+                    linkName="opening for autechre"
+                    link="https://lime68k.bandcamp.com/album/opening-for-autechre"
+                    thingType="release"
+                    linkType="external-link"
+                    releaseImageLink={ae}
+                    date="2026-10-20"
+                    imageAlt="there to spine"
+                />
+            </li>
+            <li>
+                <Thing
+                    linkName="in a blink"
+                    link="https://lime68k.bandcamp.com/album/in-a-blink"
+                    thingType="release"
+                    linkType="external-link"
+                    releaseImageLink={blink}
+                    date="2026-09-11"
+                    imageAlt="there to spine"
+                />
+            </li>
             <li>
                 <Thing
                     linkName="there to spine"
